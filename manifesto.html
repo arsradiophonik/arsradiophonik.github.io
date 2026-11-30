@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ars Radiophonik</title>
+<style>
+@font-face {
+  font-family: "Kappa20";
+  src: url("JF-Dot-Kappa20-0213.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --red: #ff0000;
+  --black: #000000;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--black);
+  color: var(--red);
+}
+
+body {
+  font-family: "Kappa20", "MS Gothic", monospace;
+  font-size: 20px;
+  line-height: 1.7;
+  text-align: center;
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+  padding: 60px 20px 100px;
+  overflow-wrap: anywhere;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+p { margin: 0 0 40px; }
+
+.m { font-size: 40px; line-height: 1.3; }
+.l { font-size: 60px; line-height: 1.2; }
+.x { font-size: 80px; line-height: 1.1; }
+
+.a { display: inline-block; transform: rotate(-4deg); }
+.b { display: inline-block; transform: rotate(3deg); }
+.c { display: inline-block; transform: rotate(-2deg) translateY(6px); }
+.d { display: inline-block; transform: rotate(5deg) translateY(-6px); }
+
+.inv {
+  background: var(--red);
+  color: var(--black);
+  padding: 0 8px;
+}
+
+.shake {
+  display: inline-block;
+  animation: shake 0.9s steps(2, end) infinite;
+}
+
+@keyframes shake {
+  0%   { transform: translate(0, 0) rotate(-2deg); }
+  25%  { transform: translate(3px, -2px) rotate(1deg); }
+  50%  { transform: translate(-3px, 2px) rotate(-1deg); }
+  75%  { transform: translate(2px, 3px) rotate(2deg); }
+  100% { transform: translate(0, 0) rotate(-2deg); }
+}
+
+@media (max-width: 640px) {
+  .m { font-size: 40px; }
+  .l { font-size: 40px; }
+  .x { font-size: 60px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shake { animation: none; }
+}
+</style>
+</head>
+<body>
+<main>
+
+<p>このサイトでは、俺と仲間たちは<br><span class="x shake">normies</span><br><span class="l a">larpers</span> <span class="l d">posers</span><br>が<span class="x inv">大嫌い</span>だ。</p>
+
+<p>現代社会は本当に<br><span class="x b">反吐が出る</span><br>ほど<span class="l inv">おぞましい</span>。</p>
+
+<p>自分自身の知識、努力、そして <span class="m c">niche</span> な好奇心のおかげで見つけて楽しんできたものすべてが、今では <span class="l shake">Google</span> や <span class="l shake">Meta</span> のような企業の企業マーケティングに従う<span class="m">アルゴリズム</span>の網に単純化されてしまった。それに気づくと<br><span class="x inv">胸クソ悪い</span>！！</p>
+
+<p>今や<span class="l a">発見</span>するのに、最低限の知識も、<span class="m">覚悟</span>も、努力も、理解も要らない！！</p>
+
+<p>今や平均的な <span class="l b">consumer</span> は、SNSの奇抜な <span class="x shake">guru</span> 気取りで、アルゴリズムに <span class="m">feed</span> し続けることを悦び、拾い集めた<span class="l inv">カス</span>を超レアな宝石のように見せびらかして、他人の注目を引こうとする。</p>
+
+<p>そして、これがオリジナルのアーティストやクリエイターのためになると言う奴らもいるが、実際に得をするのは<span class="l c">企業</span>、新しい <span class="m">distros</span>、そして<span class="l d">第三者</span>だけだ。同時に、そいつらがあのクソ <span class="x shake">influencers</span> どもを養っている！</p>
+
+<p>だから、ある物事を知っている、わかっていると言い張る連中の大半に<span class="x inv">ムカつく</span>。<br>そいつらは見た目も精神もどう見てもそれを体現しておらず、その <span class="m">niche</span> を形作る種類の人間に属していない。</p>
+
+<p><span class="l a">pseudo influencers</span> は全てを悪化させるだけで、同じ<span class="x b">牛</span>を、それを特別にしていたものが何も残らなくなるまで<span class="l inv">搾り尽くす</span>。</p>
+
+<p>バカ同士で同じ<span class="l c">ミルク</span>を売り合い、同じ過程が繰り返される。</p>
+
+<p>現代社会は、すでに存在する<span class="l d">芸術</span>を、低品質なコンテンツと <span class="x shake">AI</span> で<span class="x inv">劣化</span>させることしか知らない。</p>
+
+<p><span class="m">normies</span> のクソを食いに戻れ！<br><span class="x a">てめえらの</span><span class="x inv">うんこ</span><span class="x b">で</span><br><span class="x shake">喉を詰まらせろ</span>！</p>
+
+</main>
+</body>
+</html>
